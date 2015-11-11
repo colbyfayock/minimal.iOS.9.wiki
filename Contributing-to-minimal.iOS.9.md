@@ -1,5 +1,3 @@
-#Contributing to minimal.iOS.9
-
 ###Commits / Pull Requests
 
 Please try to keep commits separate, clean, and organized on a new branch when making a pull request
