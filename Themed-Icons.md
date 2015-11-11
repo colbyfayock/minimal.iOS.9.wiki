@@ -1,4 +1,4 @@
-* Not always 100% updated
+_Not always 100% updated_
 
  - 1Password
  - 2048
